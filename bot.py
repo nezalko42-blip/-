@@ -6,7 +6,7 @@ import asyncio
 from datetime import datetime, timedelta
 
 # ===== ТОКЕН (ВАШ) =====
-TOKEN = "8724862726:AAG6frfdF085HAJzEfltN0Uqor0WLAwEcwU"
+TOKEN = ""
 
 # ===== ВКЛЮЧАЕМ ЛОГИ =====
 logging.basicConfig(
